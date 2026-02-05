@@ -1,0 +1,25 @@
+# Build
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# Secrets
+appsettings.Development.json
+appsettings.*.json
+
+# EF
+Migrations/*.Designer.cs
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+@RapidLog.API_HostAddress = http://localhost:5159
+
+GET {{RapidLog.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RapidLog.API", "RapidLog.API\RapidLog.API.csproj", "{F499F9DA-E630-4981-B2B3-3CC14C2A026A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RapidLog.Application", "RapidLog.Application\RapidLog.Application.csproj", "{5CA44BC2-CEDF-4570-BE57-8051BD85E09D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RapidLog.Domain", "RapidLog.Domain\RapidLog.Domain.csproj", "{06D49DA1-842E-4D45-90D6-FBDE7EE889B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RapidLog.Infrastructure", "RapidLog.Infrastructure\RapidLog.Infrastructure.csproj", "{4D2853BD-3A6B-400E-87DA-EF67327793A2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F499F9DA-E630-4981-B2B3-3CC14C2A026A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F499F9DA-E630-4981-B2B3-3CC14C2A026A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F499F9DA-E630-4981-B2B3-3CC14C2A026A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F499F9DA-E630-4981-B2B3-3CC14C2A026A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5CA44BC2-CEDF-4570-BE57-8051BD85E09D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5CA44BC2-CEDF-4570-BE57-8051BD85E09D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5CA44BC2-CEDF-4570-BE57-8051BD85E09D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5CA44BC2-CEDF-4570-BE57-8051BD85E09D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{06D49DA1-842E-4D45-90D6-FBDE7EE889B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06D49DA1-842E-4D45-90D6-FBDE7EE889B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06D49DA1-842E-4D45-90D6-FBDE7EE889B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06D49DA1-842E-4D45-90D6-FBDE7EE889B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D2853BD-3A6B-400E-87DA-EF67327793A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D2853BD-3A6B-400E-87DA-EF67327793A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D2853BD-3A6B-400E-87DA-EF67327793A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D2853BD-3A6B-400E-87DA-EF67327793A2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
