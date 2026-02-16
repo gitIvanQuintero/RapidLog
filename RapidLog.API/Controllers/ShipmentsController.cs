@@ -1,9 +1,11 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using RapidLog.Infrastructure.Data;
+using Microsoft.AspNetCore.Authorization;
 
 namespace RapidLog.API.Controllers;
 
+[Authorize]
 [ApiController]
 [Route("api/[controller]")]
 public class ShipmentsController : ControllerBase

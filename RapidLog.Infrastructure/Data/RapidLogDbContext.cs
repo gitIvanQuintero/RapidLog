@@ -9,4 +9,5 @@ public class RapidLogDbContext : DbContext
         : base(options) { }
 
     public DbSet<Shipment> Shipments => Set<Shipment>();
+    public DbSet<User> Users => Set<User>();
 }
